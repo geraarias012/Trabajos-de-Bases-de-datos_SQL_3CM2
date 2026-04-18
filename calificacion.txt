@@ -1,0 +1,30 @@
+Tabla cliente: 1
+Tabla empleado: 1
+Tabla subordinado: 0
+Tabla prestamo: 1
+Tabla cliente_has_prestamo: 1
+Tabla cuenta: 0.5
+Tabla cuenta_ahorro: 1
+Tabla cuenta_corriente: 0.5
+Tabla cliente_has_cuenta: 1
+Tabla pago: 0.5
+Tabla sucursal: 1
+
+Total 8.5
+Calificación 7.7
+
+
+Tabla hotel: 1
+Tabla sala: 1
+Tabla medios: 0
+Tabla participante: 1
+Tabla hotel_has_participante:1
+Tabla pais: 1
+Tabla jugador: 1
+Tabla arbitro: 1
+Tabla partida: 0.5
+Tabla movimiento: 1
+Tabla jugador_has_partidad: 1
+
+Total 9.5
+Calificación 8.63
